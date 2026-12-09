@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.Pocket" parent="android:style/Theme.Material.Light.NoActionBar" />
+</resources>
